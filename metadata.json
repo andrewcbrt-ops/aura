@@ -1,6 +1,6 @@
 {
-  "name": "AURA 60 | Luxury 60ft Tiny Homes & Architectural Living",
-  "description": "Production-ready e-commerce store & customizer for bespoke 60ft architectural tiny homes, featuring real-time model customizer, interactive floor plans, delivery estimator, and technical deployment blueprint.",
+  "name": "Pocket Properties | Luxury 60ft Architectural Tiny Homes",
+  "description": "Bespoke 60-foot architectural tiny homes engineered in Bend, Oregon. Explore single-level floor plans, customize finishes, and plan turnkey site delivery.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
